@@ -1,0 +1,6 @@
+{
+  "name": "SMC 盘感训练器",
+  "description": "专为 Smart Money Concepts（SMC）交易模型设计的 K 线逐根回放训练器，涵盖流动性扫损、BOS、浅旗形突破、订单块、突破块与等高点扫损六大经典模型。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
